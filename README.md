@@ -22,17 +22,4 @@ Data scientist, working remotely from the Azores. Forecasting and learning-based
 </tr>
 </table>
 
-### Work in progress
-
-<table>
-<tr>
-<td width="72" align="center"><img src="icons/icon-loop.png" width="48" height="48" alt=""></td>
-<td><b>The Loop</b><br>Learns from recurring team games in different sports, and ranks players, scouts and forecasting models.</td>
-</tr>
-<tr>
-<td width="72" align="center"><img src="icons/icon-syntropolis.png" width="48" height="48" alt=""></td>
-<td><b>Syntropolis</b><br>A planner for syntropic agroforestry plots.</td>
-</tr>
-</table>
-
 [LinkedIn](https://www.linkedin.com/in/hugo-fernandes) · [Publications](https://scholar.google.com/citations?user=JG7xb2AAAAAJ)
