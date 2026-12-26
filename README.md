@@ -1,5 +1,3 @@
-### Hi, I'm Hugo
-
 Data scientist, working remotely from the Azores. Forecasting and learning-based optimization.
 
 ### Current projects
