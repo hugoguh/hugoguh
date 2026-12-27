@@ -22,4 +22,4 @@ Data scientist, working remotely from the Azores. Forecasting and learning-based
 </tr>
 </table>
 
-[LinkedIn](https://www.linkedin.com/in/hugo-fernandes) · [Publications](https://scholar.google.com/citations?user=JG7xb2AAAAAJ)
+[LinkedIn](https://www.linkedin.com/in/hugo-fernandes) · [Publications](https://scholar.google.com/citations?user=JG7xb2AAAAAJ&view_op=list_works&sortby=pubdate)
